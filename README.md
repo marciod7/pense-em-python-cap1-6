@@ -22,4 +22,5 @@ Este projeto contém meus estudos baseados nos **seis primeiros capítulos** do 
 ## 💡 Como Executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU_USUARIO/pense_em_python_cap1-6.git
+ git clone https://github.com/marciod7/pense-em-python-cap1-6.git
+
