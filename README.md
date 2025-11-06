@@ -24,3 +24,6 @@ Este projeto contém meus estudos baseados nos **seis primeiros capítulos** do 
    ```bash
  git clone https://github.com/marciod7/pense-em-python-cap1-6.git
 
+ 📫 Entre em contato comigo no LinkedIn: [linkedin.com/in/marcio-programador](https://www.linkedin.com/in/marcio-programador)
+
+
